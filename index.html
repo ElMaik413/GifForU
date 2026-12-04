@@ -6,59 +6,97 @@
     <title>Para Mariel</title>
     <style>
         body {
-            background-color: #121212;
-            color: #e0e0e0;
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: #0b0b0e;
+            color: #d1d1d6;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
             display: flex;
             justify-content: center;
             align-items: center;
             min-height: 100vh;
             margin: 0;
-            padding: 20px;
+            padding: 15px;
+            box-sizing: border-box;
         }
         .card {
-            background-color: #1e1e1e;
-            padding: 40px;
-            border-radius: 12px;
-            max-width: 650px;
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+            background-color: #141419;
+            border: 1px solid #2a222a;
+            border-top: 3px solid #5a1827;
+            padding: 30px 20px;
+            border-radius: 10px;
+            width: 100%;
+            max-width: 600px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+            box-sizing: border-box;
             line-height: 1.8;
         }
         h1 {
-            font-size: 1.6rem;
-            margin-bottom: 30px;
-            color: #ffffff;
+            font-size: 1.5rem;
+            margin-bottom: 25px;
+            color: #f2f2f5;
             font-weight: 400;
             text-align: center;
-            letter-spacing: 1px;
+            letter-spacing: 2px;
+            font-family: "Georgia", serif;
         }
         .stanza {
-            margin-bottom: 25px;
-            text-align: center;
+            margin-bottom: 22px;
+            text-align: left;
         }
         p {
-            margin-bottom: 0;
+            margin: 0 0 12px 0;
+            font-size: 0.95rem;
         }
         .quote {
             font-style: italic;
-            color: #b0b0b0;
-            border-left: 2px solid #555;
+            color: #b59ea3;
+            border-left: 2px solid #5a1827;
             padding-left: 15px;
-            margin: 30px 0;
-            text-align: left;
-            font-size: 0.95rem;
+            margin: 25px 0;
+            font-size: 0.9rem;
+            background: rgba(90, 24, 39, 0.05);
+            padding-top: 8px;
+            padding-bottom: 8px;
         }
         .music-container {
-            margin-top: 35px;
-            border-top: 1px solid #333;
+            margin-top: 30px;
+            border-top: 1px solid #221e22;
             padding-top: 20px;
             text-align: center;
         }
-        iframe {
+        .music-title {
+            font-size: 0.8rem;
+            color: #948e94;
+            margin-bottom: 12px;
+            letter-spacing: 1px;
+        }
+        /* Contenedor responsivo para el iframe de Spotify */
+        .spotify-embed {
+            position: relative;
+            width: 100%;
+            height: 80px;
             border-radius: 12px;
+            overflow: hidden;
+        }
+        iframe {
             width: 100%;
             height: 80px;
             border: none;
+        }
+
+        /* Ajustes específicos para celulares */
+        @media (max-width: 480px) {
+            body {
+                padding: 10px;
+            }
+            .card {
+                padding: 20px 15px;
+            }
+            h1 {
+                font-size: 1.3rem;
+            }
+            p {
+                font-size: 0.9rem;
+            }
         }
     </style>
 </head>
@@ -99,7 +137,7 @@
 
         <div class="quote">
             "En medio del invierno aprendí por fin que había en mí un invencible verano."<br>
-            <small style="color: #888; display: block; margin-top: 5px;">— Albert Camus</small>
+            <small style="color: #8c7379; display: block; margin-top: 5px;">— Albert Camus</small>
         </div>
 
         <div class="stanza">
@@ -109,9 +147,11 @@
         </div>
 
         <div class="music-container">
-            <p style="font-size: 0.85rem; color: #888; margin-bottom: 10px;">🎵 <em>Escúchalo aunque se la conoces: "Lago en el cielo" — Gustavo Cerati</em></p>
-            <!-- Reproductor oficial integrado de Spotify -->
-            <iframe src="https://open.spotify.com/track/17eJyYLIlMNlOqcwHYJ9F2?si=41809e95bb394bcd" height="80" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            <div class="music-title">🎵 LAGO EN EL CIELO — GUSTAVO CERATI</div>
+            <div class="spotify-embed">
+                <!-- Reproductor de Spotify con tu enlace específico -->
+                <iframe src="https://open.spotify.com/embed/track/17eJyYLIlMNlOqcwHYJ9F2?utm_source=generator&theme=0" width="100%" height="80" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            </div>
         </div>
     </div>
 
